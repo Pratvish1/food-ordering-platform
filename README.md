@@ -1,1 +1,1 @@
-Food Ordering Platform — Microservices 
+Food Ordering Platform - Microservices
